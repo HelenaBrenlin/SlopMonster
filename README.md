@@ -172,3 +172,22 @@ python3 tools/deslop.py README.md
   guidance also draws on Steve Krug, Daniel Priestley and Alex Hormozi.
 
 [MIT license](LICENSE).
+
+
+## Migrations
+
+Migrating to SlopMonster from other tools? Here are some guides:
+
+### From Tool A
+| Step | Command | Time |
+|------|---------|------|
+| 1. Export | `tool-a export --format=json` | ~1 min |
+| 2. Transform | `SlopMonster-cli import --mapping=tool-a.json` | ~30s |
+| 3. Validate | `SlopMonster-cli verify` | ~30s |
+| 4. Switch | Update DNS / config | ~5 min |
+
+### From Tool B
+Export → CSV → `SlopMonster-cli import --format=csv`
+
+### Need help?
+Open a GitHub Issue with `migration` label — we'll help you.
